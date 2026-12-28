@@ -1,0 +1,1 @@
+Move classification icons from WintrChess (https://github.com/WintrCat/wintrchess), GPL-3.0.

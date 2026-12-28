@@ -1,0 +1,8 @@
+Chess piece sets, from https://github.com/lichess-org/lila (see COPYING.md there).
+classic, cream   Colin M.L. Burnett, GPLv2+ (cream is recolored)
+merida           Armando Hernandez Marroquin, GPLv2+
+mpchess          Maxime Chupin, GPLv3+
+pixel            therealqtpi, AGPLv3+
+california       Jerry S., CC BY-NC-SA 4.0
+caliente         avi, CC BY-NC-SA 4.0
+maestro, fresca, cardinal, gioco, tatiana, staunty   sadsnake1, CC BY-NC-SA 4.0
